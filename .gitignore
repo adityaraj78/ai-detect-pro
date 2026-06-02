@@ -1,0 +1,57 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual Environments ──────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Datasets (large files) ────────────────────────────────────
+ai_detector_v2/data/raw/
+ai_detector_v2/data/Final_Dataset/
+ai_detector_v2/data/Phase2_Dataset/
+ai_detector_v2/data/*.zip
+
+# ── Model Checkpoints (large files) ──────────────────────────
+ai_detector_v2/models/checkpoints/
+ai_detector_v2/models/*.pth
+ai_detector_v2/models/*.pt
+
+# ── Jupyter Notebooks Outputs ─────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── macOS ─────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDE / Editor ──────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Logs & Temp ───────────────────────────────────────────────
+*.log
+*.tmp
+logs/
+runs/
+
+# ── Kaggle credentials (NEVER commit!) ───────────────────────
+kaggle.json
+.env
+
+# ── Streamlit cache ───────────────────────────────────────────
+.streamlit/
