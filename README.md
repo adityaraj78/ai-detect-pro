@@ -225,9 +225,3 @@ A detailed research paper documenting the methodology, dataset construction, tra
 **Aditya**  
 B.Tech Computer Science & Engineering  
 AI / Deep Learning Enthusiast  
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License.
